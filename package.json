@@ -1,0 +1,38 @@
+{
+  "name": "programmer-toolkit-v2",
+  "version": "2.0.0",
+  "description": "Koleksi lengkap utility functions v2.0 dengan fitur advanced - encryption, image processing, API helpers, dan banyak lagi",
+  "main": "js-utils-v2/utils.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "utility",
+    "helper",
+    "toolkit",
+    "javascript",
+    "typescript",
+    "php",
+    "python",
+    "css",
+    "utilities",
+    "functions",
+    "snippets",
+    "encryption",
+    "image-processing",
+    "api-client",
+    "cache"
+  ],
+  "author": "Afdhal - DHA Production",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dhall-afdhal/programmer-toolkit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dhall-afdhal/programmer-toolkit/issues"
+  },
+  "homepage": "https://github.com/dhall-afdhal/programmer-toolkit#readme"
+}
+

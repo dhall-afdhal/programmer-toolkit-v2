@@ -1,0 +1,42 @@
+{
+  "name": "programmer-toolkit/v2",
+  "description": "PHP Utility Functions v2.0 - Kumpulan fungsi utility untuk PHP dengan fitur advanced",
+  "type": "library",
+  "license": "MIT",
+  "keywords": [
+    "php",
+    "utility",
+    "helper",
+    "toolkit",
+    "functions",
+    "encryption",
+    "security",
+    "image-processing",
+    "cache"
+  ],
+  "authors": [
+    {
+      "name": "Afdhal",
+      "email": "toolkit@example.com",
+      "homepage": "https://github.com/dhall-afdhal",
+      "role": "Developer"
+    },
+    {
+      "name": "DHA Production",
+      "role": "Organization"
+    }
+  ],
+  "require": {
+    "php": ">=7.4",
+    "ext-gd": "*",
+    "ext-openssl": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "Toolkit\\": "php-utils-v2/"
+    }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
+
